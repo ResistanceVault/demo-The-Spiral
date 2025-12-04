@@ -1,0 +1,2 @@
+python ..\..\tools\blendpart_gen\blendpart_gen.py ..\..\tools\fluids_v2\Release\debug.txt part.bin fluidsim.bin -fluidsim -frc 460
+python ..\..\tools\blendpart_gen\blendpart_gen.py ..\..\tools\fluids_v2\Release\debug_fifty.txt part.bin fluidsim_fifty.bin -fluidsim -frc 383

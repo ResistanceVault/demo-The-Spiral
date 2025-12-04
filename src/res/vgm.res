@@ -1,0 +1,1 @@
+BIN rsc_fon "fon.rsc" 256
